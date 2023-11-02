@@ -1,4 +1,4 @@
-## Preference page in FreeCAD
+# Preference page in FreeCAD
 ![image](https://github.com/APEbbers/TechDrawTitleBlockUtility/assets/10145631/a31503d1-f5cd-4704-a19f-557b34901071)
 
 1. Tabpage with settings for the TitleBlock WorkBench
@@ -18,6 +18,12 @@
 
 3. Not all drawing titleblocks have mentioned the units of your documents or the total number of pages in your document.
    Optional you can store these values in the spreadsheet. Check the values that you want to store.
+
+## Settings for the use of an external file
+
+## Settings for the TechDraw workbench
+
+## Developer mode
 
 
 
