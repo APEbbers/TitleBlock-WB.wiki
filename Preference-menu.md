@@ -6,7 +6,7 @@
 3. Tabpage for settings for the TechDraw Workbench
 4. Checkbox to enable debug mode
 
-## Settings fot the Titleblock Workbench
+## Titleblock Workbench
 ![image](https://github.com/APEbbers/TechDrawTitleBlockUtility/assets/10145631/cc3f1564-930b-42d8-901e-9b999506e613)
 
 1. You can use the filename of your document as drawing title.
@@ -19,9 +19,9 @@
 3. Not all drawing titleblocks have mentioned the units of your documents or the total number of pages in your document.
    Optional you can store these values in the spreadsheet. Check the values that you want to store.
 
-## Settings for the use of an external file
+## External source
 
-## Settings for the TechDraw Workbench
+## TechDraw Workbench
 
 ## Developer mode
 
