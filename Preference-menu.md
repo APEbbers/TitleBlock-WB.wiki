@@ -6,7 +6,7 @@
 3. Tabpage for settings for the TechDraw Workbench
 4. Checkbox to enable debug mode
 
-## Settings fot the Titleblock Workbench
+## 1. Settings fot the Titleblock Workbench
 ![image](https://github.com/APEbbers/TechDrawTitleBlockUtility/assets/10145631/cc3f1564-930b-42d8-901e-9b999506e613)
 
 1. You can use the filename of your document as drawing title.
