@@ -1,5 +1,5 @@
-## Single document with multiple pages
+## 1. Single document with multiple pages
 
-## Multiple documents
+## 2. Multiple documents
 
-## Multiple users
+## 3. Multiple users
