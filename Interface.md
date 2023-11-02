@@ -1,8 +1,8 @@
 ## Titleblock Workbench
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/47d1694d-f4bf-4ce9-b715-35b77b46c7b6)
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/903f5a81-a956-4ce7-9ffe-900d33730b8b)
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/04b8b553-bd35-4cd5-a947-4a0250b68b46)
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/c5efa2d9-8ca4-4e38-a427-7371bed3fd05)
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/47d1694d-f4bf-4ce9-b715-35b77b46c7b6" height="150">
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/903f5a81-a956-4ce7-9ffe-900d33730b8b" height="150">
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/04b8b553-bd35-4cd5-a947-4a0250b68b46" height="150">
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/c5efa2d9-8ca4-4e38-a427-7371bed3fd05" height="150">
 
 ### The following buttons are present in the menu:  
 
@@ -30,7 +30,7 @@ These settings are considered as user preference.
 Imports the settings from excel to the workbench.
 
 ### The following toolbar is present when the TitleBlock Workbench is activated:
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/20a9c42a-ec61-459f-ab56-4b55ede58196)
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/20a9c42a-ec61-459f-ab56-4b55ede58196" height="150">
 
 **1. Populate titleblock**  
 Fills the titleblock with the data stored in the spreadsheet. This function is always present. With or without the use an external source.
@@ -46,7 +46,7 @@ Button 3 is present when the use of an external source _**is**_ enabled.
 
 
 ## TechDraw Workbench
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/959e1352-35a1-4771-872e-9961d2412733)
+<img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/959e1352-35a1-4771-872e-9961d2412733" height="150">
 
 In the TechDraw Workbench a toolbar with two buttons can be added:
 (See [Preferences](https://github.com/APEbbers/TitleBlock_Workbench/wiki/Preference-menu) to enable this toolbar). 
