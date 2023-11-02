@@ -19,11 +19,11 @@
 3. Not all drawing titleblocks have mentioned the units of your documents or the total number of pages in your document.
    Optional you can store these values in the spreadsheet. Check the values that you want to store.
 
-## Settings for the use of an external file
+## 2. Settings for the use of an external file
 
-## Settings for the TechDraw workbench
+## 3. Settings for the TechDraw Workbench
 
-## Developer mode
+## 4. Developer mode
 
 
 
