@@ -4,7 +4,7 @@
 <img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/04b8b553-bd35-4cd5-a947-4a0250b68b46" height="150">
 <img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/c5efa2d9-8ca4-4e38-a427-7371bed3fd05" height="150">
 
-### The following buttons are present in the menu:  
+### Buttons present in the menu
 
 **1. Populate titleblock**  
 Fills the titleblock with the data stored in the spreadsheet. This function is always present. With or without the use an external source.
@@ -29,7 +29,7 @@ These settings are considered as user preference.
 **6. Import settings**  
 Imports the settings from excel to the workbench.
 
-### The following toolbar is present when the TitleBlock Workbench is activated:
+### Toolbar present when the TitleBlock Workbench is activated
 <img src="https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/20a9c42a-ec61-459f-ab56-4b55ede58196" height="150">
 
 **1. Populate titleblock**  
