@@ -12,7 +12,7 @@ There will be 5 columns:
 3. **Increase value**  
     Do you want to increase the property value with every page? Enter a char. (for example "X"). 
 4. **Factor**  
-    Enter the number for how much the property value should increase. If left empty, this will be 1. (E.g. When the property value in column 2 is 1. and you enter 10 as a factor, the values per page will be:
+    Enter the number for how much the property value should increase. If left empty, this will be 1. (For example: When the property value in column 2 is 1. and you enter 10 as a factor, the values per page will be:
     - page 1: 1
     - page 2: 1+10 = 11
     - page 3: 1+20 = 21
@@ -50,16 +50,18 @@ If you have multiple documents, it can be easier to have one source with data fo
    - Optionally populate the titleblock when importing the data from excel to the spreadsheet.
    <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/ce8fdb26-422f-4c99-9c68-b6f7bc9a6b3e width="300">  
 4. Click on the button "Import data from titleblock"  
-   <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/512b808b-3557-4e18-86f8-c60902f87c71 width="100">
-5. Check the data and click on the button "Populate titleblock". The titleblock in every page in your document will be updated with the data from the spreadsheet. 
+   <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/db84547d-90c3-487b-9cdc-b0f854690e7e width="200">
+5. A spreadsheet named "TitleBlock" will be created. Check the data, change if necessary. Empty the values for the properties that are page/document specific.  
+6. Go to the menu "TitleBlock" and click on the button "Populate titleblock". The titleblock in every page in your document will be updated with the data from the spreadsheet.  
    <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/d86d4182-6e8a-4317-bb5e-35d01df77565 width="100">
+7. Enter the editable data for every page that is page specific. For example: Title, Roughness, Scale, etc.
 
-Steps 4 and 5 have to be done for every document from now on.
+Steps 4, 5, 6 and 7 have to be done for every document from now on.
 
 ## Multiple users
 When working on a project with multiple users, this workbench can be used to ensure that every project member fills in the drawings with the same project data. The settings for this workbench can by synchronized for every project member as well.
 
-As an administrator or key-user take the following steps:
+### Administrator
 1. Create a excel workbook in a shared location.
 2. Open a document and create a page if you don't have done that already.
 3. Go to "Edit->Preferences"and select "TitleBlock WB". Then:  
@@ -68,7 +70,26 @@ As an administrator or key-user take the following steps:
    - Enter the top left cell for the table with data (3)
    - Optionally populate the titleblock when importing the data from excel to the spreadsheet.
    <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/ce8fdb26-422f-4c99-9c68-b6f7bc9a6b3e width="300">
-4. Set all the settings like system properties to be mapped or included.
-5. Check "Import settings from external source". Then:
+4. Click on the button "Import data from titleblock"  
+   <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/98694c11-5bd8-4199-873f-e1d25ad69238 width="100">
+5. Check the data, change if necessary. Empty the values for the properties that are page/document specific.
+6. Go to "TitleBlock->Excel functions" and click "Export data". A "saveas" dialog will appear. Select the excel sheet. (You can also enter a new name.)
+   The Excel workbook will be overwritten. If "Import workbench settings from external source" is checked under preferences, the settings will be imported as well. The preferences will be updated when a new workbook is created.
+7. Set all the settings like system properties to be mapped or included. (If not done already)
+8. Check "Import settings from external source". Then:
    - Enter the name for the worksheet for the settings. (1) 
    - Enter the top left cell for the table with data (2)
+9. Click "Apply" on the preference menu and close the menu.
+10.Go to "TitleBlock->Settings" and click "Export settings". A dialog will appear where you can fill in the name of the worksheet for the settings.
+   The name set in the preferences is already filled in. Click "Ok". A second dialog will appear where you can fill in the top left cell for the table with the settings. The value entered in the preference menu is already filled in. Press "Ok".
+   An excel sheet with the settings will be created in the same workbook where the titleblock data is stored. If the excel sheet already exists, it will be updated.
+
+### Users
+1. Open a document and create a page if you don't have done that already.
+2. Click on "Import data from Excel"  
+   <img src=https://github.com/APEbbers/TitleBlock-WB/assets/10145631/512b808b-3557-4e18-86f8-c60902f87c71 width="100">
+3. Click on the button "Populate titleblock". The titleblock in every page in your document will be updated with the data from the spreadsheet.  
+   <img src=!https://github.com/APEbbers/TitleBlock-WB/assets/10145631/1079cd68-9613-4319-b76a-5280bdd81577 width="100">
+4. Enter the editable data for every page that is page specific. For example: Title, Roughness, Scale, etc.
+
+**Important note: After changing settings in the preference menu, restart FreeCAD!**
