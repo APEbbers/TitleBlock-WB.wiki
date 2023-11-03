@@ -20,7 +20,7 @@
    Optional you can store these values in the spreadsheet. Check the values that you want to store.
 
 ## External source
-![image](https://github.com/APEbbers/TitleBlock_Workbench/assets/10145631/2f96334a-051f-4f0f-a762-a57bfee093a0)
+![image](https://github.com/APEbbers/TitleBlock-WB/assets/10145631/120bd88d-6cca-49af-ab16-2b1e10e92478)
 
 1. You can use an external source to import data into a spreadsheet.
    When checked, do the following:
