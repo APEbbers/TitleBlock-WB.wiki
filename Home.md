@@ -13,3 +13,5 @@ This workbench is developed to import data for the titleblock in your TechDraw d
 2. Use a central Excel workbook when working with multiple documents. You can set standard data like Project name, approver name, etc.
 3. Use a central Excel workbook on a shared location when working with multiple people on a project.
    Like with way 2, you can set standard date but also synchronise workbook settings among all users.
+
+**Important note: After changing settings in the preference menu, FreeCAD needs to be restarted!**
