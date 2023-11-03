@@ -18,4 +18,6 @@ This workbench is developed to import data for the titleblock in your TechDraw d
 > 
 ***
 
-**Important note: After changing settings in the preference menu, FreeCAD needs to be restarted!**
+**Important note: After changing settings in the preference menu, FreeCAD needs to be restarted!**  
+Additional note: To ensure that the optional toolbar for the TechDraw Workbench is loaded during startup,
+Set this workbench to auto-load.
