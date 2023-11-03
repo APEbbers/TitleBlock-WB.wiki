@@ -1,4 +1,4 @@
-# TechDrawTitleBlockUtility
+# TechDraw Workbench
 This workbench is developed to import data for the titleblock in your TechDraw drawing.
 
 **The main functions are:**  
