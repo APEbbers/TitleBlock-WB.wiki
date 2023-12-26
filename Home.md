@@ -2,6 +2,8 @@ This workbench is developed to import data for the titleblock in your TechDraw d
 
 **The main functions are:**  
 - Load the data (editable fields with or without values) from your drawing into a spreadsheet
+- Use document information from your document as input.
+- Use system units from your system as input.
 - Export the data to an excel workbook
 - Import data from an excel workbook to a spreadsheet
 - Fill the titleblock on all pages in your document from data in the spreadsheet
