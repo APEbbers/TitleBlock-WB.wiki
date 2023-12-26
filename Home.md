@@ -19,5 +19,7 @@ This workbench is developed to import data for the titleblock in your TechDraw d
 ***
 
 **Important note: After changing settings in the preference menu, FreeCAD needs to be restarted!**  
-Additional note: To ensure that the optional toolbar for the TechDraw Workbench is loaded during startup,
+Additional notes: 
+* To ensure that the optional toolbar for the TechDraw Workbench is loaded during startup,
 Set this workbench to auto-load.
+* Although this workbench makes use of excel files,it does not depend on Excel itself. You can use any program to open, read and modify your Excel file. For example you can use LibreOffice or OpenOffice.
